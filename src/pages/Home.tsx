@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { categories, featuredProducts, brands } from '@/data/products';
@@ -100,6 +100,7 @@ function CategoryCarousel() {
   const sectionRef = useRef<HTMLDivElement>(null);
   const cardsRef = useRef<HTMLDivElement>(null);
   const scrollPosRef = useRef(0);
+  const navigate = useNavigate();
 
   useEffect(() => {
     if (!sectionRef.current || !cardsRef.current) return;
@@ -207,7 +208,7 @@ function CategoryCarousel() {
               transformStyle: 'preserve-3d',
               backfaceVisibility: 'hidden',
             }}
-            onClick={() => window.location.href = '/collection'}
+            onClick={() => navigate('/collection')}
           >
             <div className="bg-[#12141a] rounded-lg overflow-hidden shadow-xl transition-shadow group-hover:shadow-2xl">
               <div className="h-[220px] overflow-hidden">
@@ -252,7 +253,7 @@ function PromoBanner() {
   return (
     <section ref={sectionRef} className="relative h-[400px] md:h-[500px] overflow-hidden">
       <img
-        src="/images/promo-banner.jpg"
+        src="https://images.unsplash.com/photo-1560343090-f0409e92791a?w=1920&h=800&fit=crop"
         alt="عرض خاص"
         className="absolute inset-0 w-full h-full object-cover"
       />
@@ -377,7 +378,7 @@ function HeroSection() {
       {/* Background image (no video, use image for reliability) */}
       <div className="absolute inset-0">
         <img
-          src="/images/section-formal.jpg"
+          src="https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=1920&h=1080&fit=crop"
           alt="Hero background"
           className="w-full h-full object-cover"
         />

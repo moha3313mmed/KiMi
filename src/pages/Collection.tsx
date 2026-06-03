@@ -94,14 +94,17 @@ export default function Collection() {
                 <h4 className="text-white/80 font-semibold text-sm mb-3">التصنيف</h4>
                 <div className="space-y-2">
                   {categories.map((cat) => (
-                    <label key={cat.id} className="flex items-center gap-2.5 cursor-pointer group">
+                    <label 
+                      key={cat.id} 
+                      className="flex items-center gap-2.5 cursor-pointer group"
+                      onClick={() => toggleCategory(cat.name)}
+                    >
                       <div
                         className={`w-4 h-4 rounded border flex items-center justify-center transition-colors ${
                           activeCategories.includes(cat.name)
                             ? 'bg-[#c45c48] border-[#c45c48]'
                             : 'border-[#191c24] group-hover:border-[#c45c48]/50'
                         }`}
-                        onClick={() => toggleCategory(cat.name)}
                       >
                         {activeCategories.includes(cat.name) && (
                           <svg className="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -121,14 +124,17 @@ export default function Collection() {
                 <h4 className="text-white/80 font-semibold text-sm mb-3">الماركة</h4>
                 <div className="space-y-2">
                   {brands.map((brand) => (
-                    <label key={brand} className="flex items-center gap-2.5 cursor-pointer group">
+                    <label 
+                      key={brand} 
+                      className="flex items-center gap-2.5 cursor-pointer group"
+                      onClick={() => toggleBrand(brand)}
+                    >
                       <div
                         className={`w-4 h-4 rounded border flex items-center justify-center transition-colors ${
                           activeBrands.includes(brand)
                             ? 'bg-[#c45c48] border-[#c45c48]'
                             : 'border-[#191c24] group-hover:border-[#c45c48]/50'
                         }`}
-                        onClick={() => toggleBrand(brand)}
                       >
                         {activeBrands.includes(brand) && (
                           <svg className="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">

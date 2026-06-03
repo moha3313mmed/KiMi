@@ -1,5 +1,4 @@
 import { useRef, useEffect } from 'react';
-// Orders page - no Link needed
 import gsap from 'gsap';
 
 interface OrderItem {
@@ -26,9 +25,9 @@ const orders: Order[] = [
     date: '15 مايو 2026',
     status: 'processing',
     items: [
-      { name: 'حذاء أوكسفورد كلاسيكي', brand: 'Berluti', image: '/images/product-1.jpg', quantity: 1, price: 4500 },
-      { name: 'بوت تشيلسي فاخر', brand: 'John Lobb', image: '/images/product-3.jpg', quantity: 1, price: 5800 },
-      { name: 'صندل جلدي فاخر', brand: 'Loro Piana', image: '/images/product-7.jpg', quantity: 1, price: 2400 },
+      { name: 'حذاء أوكسفورد كلاسيكي', brand: 'Berluti', image: 'https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=200&h=200&fit=crop', quantity: 1, price: 4500 },
+      { name: 'بوت تشيلسي فاخر', brand: 'John Lobb', image: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=200&h=200&fit=crop', quantity: 1, price: 5800 },
+      { name: 'صندل جلدي فاخر', brand: 'Loro Piana', image: 'https://images.unsplash.com/photo-1603487742131-4160ec999306?w=200&h=200&fit=crop', quantity: 1, price: 2400 },
     ],
     total: 12700,
   },
@@ -38,8 +37,8 @@ const orders: Order[] = [
     date: '28 أبريل 2026',
     status: 'shipped',
     items: [
-      { name: 'حذاء لوفر جلدي', brand: 'Gucci', image: '/images/product-2.jpg', quantity: 1, price: 3200 },
-      { name: 'حذاء مونك ستراب', brand: 'Ferragamo', image: '/images/product-5.jpg', quantity: 1, price: 3800 },
+      { name: 'حذاء لوفر جلدي', brand: 'Gucci', image: 'https://images.unsplash.com/photo-1582897085656-c636d006a246?w=200&h=200&fit=crop', quantity: 1, price: 3200 },
+      { name: 'حذاء مونك ستراب', brand: 'Ferragamo', image: 'https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=200&h=200&fit=crop', quantity: 1, price: 3800 },
     ],
     total: 7000,
   },
@@ -49,8 +48,8 @@ const orders: Order[] = [
     date: '10 أبريل 2026',
     status: 'delivered',
     items: [
-      { name: 'سنيكرز فاخر جلدي', brand: 'Prada', image: '/images/product-4.jpg', quantity: 1, price: 2900 },
-      { name: 'حذاء دربي كلاسيكي', brand: 'Edward Green', image: '/images/product-6.jpg', quantity: 1, price: 4200 },
+      { name: 'سنيكرز فاخر جلدي', brand: 'Prada', image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=200&h=200&fit=crop', quantity: 1, price: 2900 },
+      { name: 'حذاء دربي كلاسيكي', brand: 'Edward Green', image: 'https://images.unsplash.com/photo-1478186510433-7924ee0abeaa?w=200&h=200&fit=crop', quantity: 1, price: 4200 },
     ],
     total: 7100,
   },
