@@ -185,7 +185,8 @@ export default function Checkout() {
               </div>
 
               <button
-                onClick={handleSubmit}
+                type="button"
+                onClick={(e) => handleSubmit(e as unknown as React.FormEvent)}
                 className="w-full bg-[#c45c48] text-white py-4 rounded-lg font-bold text-base mt-6 hover:bg-[#d46c58] transition-colors"
               >
                 تأكيد الطلب

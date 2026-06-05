@@ -1,10 +1,13 @@
 import { useState, useEffect, useRef } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { getProductById, getRelatedProducts } from '@/data/products';
 import { useCartStore } from '@/store/cartStore';
 import ProductCard from '@/components/ProductCard';
 import toast from 'react-hot-toast';
+
+gsap.registerPlugin(ScrollTrigger);
 
 export default function Product() {
   const { id } = useParams<{ id: string }>();

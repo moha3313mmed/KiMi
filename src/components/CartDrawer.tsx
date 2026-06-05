@@ -14,10 +14,8 @@ export default function CartDrawer() {
         onClick={closeDrawer}
       />
       <div
-        className={`fixed top-0 right-0 h-full w-full max-w-[420px] bg-[#12141a] border-r border-[#191c24] z-[200] overflow-y-auto transition-transform duration-300 ${
-          isOpen ? 'translate-x-0' : 'translate-x-full'
-        }`}
-        style={{ transform: isOpen ? 'translateX(0)' : 'translateX(100%)' }}
+        className={`fixed top-0 left-0 h-full w-full max-w-[420px] bg-[#12141a] border-l border-[#191c24] z-[200] overflow-y-auto transition-transform duration-300`}
+        style={{ transform: isOpen ? 'translateX(0)' : 'translateX(-100%)' }}
       >
         <div className="flex items-center justify-between p-6 border-b border-[#191c24]">
           <h3 className="font-heading text-xl font-semibold text-white">سلة المشتريات</h3>
